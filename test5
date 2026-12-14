@@ -713,7 +713,7 @@ do
 	INTRO.GroupTransparency = 1
 	GET_KEY.GroupTransparency = 1
 
-	local function EnterKey	v)
+	local function EnterKey(v) -- FIXED PARENTHESIS HERE
 		local textbox = v["Textbox"]
 		local gradient = v.Gradient
 		local stroke = v.UIStroke
